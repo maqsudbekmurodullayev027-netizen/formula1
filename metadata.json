@@ -1,0 +1,6 @@
+{
+  "name": "KIMI — GRIDO1 Racing Systems",
+  "description": "Official driver profile for Kimi Antonelli, driver_012 of GRIDO1 Racing Systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
